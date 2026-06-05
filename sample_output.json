@@ -1,0 +1,8 @@
+{
+  "index": 1,
+  "timestamp": 1783382400,
+  "transactions": [{"sensor_id": "Device_01", "status": "Active"}],
+  "nonce": 43219,
+  "previous_hash": "0000a1b2c3...",
+  "hash": "0000f5e6d7..."
+}
